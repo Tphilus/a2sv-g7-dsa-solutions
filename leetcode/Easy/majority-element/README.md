@@ -1,6 +1,6 @@
-<h2><a href="https://leetcode.com/problems/majority-element/">Majority Element</a></h2>
+<h2><a href="https://leetcode.com/problems/majority-element/submissions/2220072245/">Majority Element</a></h2>
 
-**Language:** Python3 &nbsp;&nbsp;|&nbsp;&nbsp; **Difficulty:** Easy &nbsp;&nbsp;|&nbsp;&nbsp; **Platform:** LeetCode &nbsp;&nbsp;|&nbsp;&nbsp; **Submitted:** December 18, 2026 at 7:53 PM
+**Language:** Python3 &nbsp;&nbsp;|&nbsp;&nbsp; **Difficulty:** Easy &nbsp;&nbsp;|&nbsp;&nbsp; **Platform:** LeetCode &nbsp;&nbsp;|&nbsp;&nbsp; **Submitted:** December 18, 2026 at 7:56 PM
 
 ---
 
@@ -39,25 +39,14 @@
 
 ```python
 
-    def majorityElement(self, nums: list[int]) -> int:
-        hash = {}
-        res = majority = 0
-
-        for n in nums:
-            hash[n] = 1 + hash.get(n, 0)
-            
-            if hash[n] > majority:
-                res = n
-                majority = hash[n]
-        
-        return res
+c
 ```
 
 ---
 
 ### 📊 Complexity
 
-- **Time:** O(n)
-- **Space:** O(n)
+- **Time:** O(1)
+- **Space:** O(1)
 
 > _Estimated from a static scan of loop nesting and allocation patterns, not true algorithmic analysis._
